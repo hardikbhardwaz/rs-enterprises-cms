@@ -9,37 +9,46 @@
   "attributes": {
     "name": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading / Client Name: Company name (e.g., 'UltraTech Cement', 'JK Lakshmi')"
     },
     "slug": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Slug / Identifier: Unique client key (e.g., 'ultratech', 'jk-lakshmi')"
     },
     "alt": {
-      "type": "string"
+      "type": "string",
+      "description": "Image Alt Text: Accessibility description for screen readers"
     },
     "industry": {
-      "type": "string"
+      "type": "string",
+      "description": "Industry Sector: Client market (e.g., 'Cement', 'Packaging', 'Chemicals')"
     },
     "logo": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image / Logo: Official corporate logo image"
     },
     "width": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Logo Width: Display width in pixels (e.g., 140)"
     },
     "height": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Logo Height: Display height in pixels (e.g., 40)"
     },
     "row": {
       "type": "integer",
-      "default": 1
+      "default": 1,
+      "description": "Marquee Row: Select 1 for top row, 2 for bottom row"
     },
     "displayOrder": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Display Order: Sequence position in the scrolling strip"
     }
   }
 }

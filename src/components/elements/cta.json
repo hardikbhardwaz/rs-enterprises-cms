@@ -9,15 +9,20 @@
   "attributes": {
     "label": {
       "type": "string",
-      "required": true
+      "required": true,
+      "default": "Request a Quote",
+      "description": "Button Text: Visible label on the button (e.g., 'Request a Quote', 'Explore Products')"
     },
     "url": {
       "type": "string",
-      "required": true
+      "required": true,
+      "default": "/contact",
+      "description": "Button Link: Destination page route or URL (e.g., '/contact', '/products/packaging-machines')"
     },
     "isExternal": {
       "type": "boolean",
-      "default": false
+      "default": false,
+      "description": "External Link: Check only if this button opens an external website"
     },
     "variant": {
       "type": "enumeration",
@@ -26,7 +31,8 @@
         "secondary",
         "outline"
       ],
-      "default": "primary"
+      "default": "primary",
+      "description": "Button Style: Visual style (primary is filled, secondary is dark, outline has border)"
     }
   }
 }

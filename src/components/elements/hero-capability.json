@@ -9,14 +9,18 @@
   "attributes": {
     "title": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Card Title: Feature or product line name (e.g., 'Automatic Net Bagging')"
     },
     "subtitle": {
-      "type": "string"
+      "type": "string",
+      "description": "Card Subtitle: Secondary highlight or capability tag (e.g., 'High-Speed Precision')"
     },
     "href": {
       "type": "string",
-      "required": true
+      "required": true,
+      "default": "/products",
+      "description": "Card Link: Destination URL (e.g., '/products/net-bagging')"
     }
   }
 }

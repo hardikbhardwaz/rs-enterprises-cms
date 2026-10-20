@@ -14,68 +14,80 @@
   "attributes": {
     "name": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading / Solution Name: Turnkey system title (e.g., 'Turnkey Cement Packing Plant')"
     },
     "slug": {
       "type": "string",
       "required": true,
-      "unique": true
+      "unique": true,
+      "description": "Slug / URL Key: Web address route (e.g., 'cement-packing-plant')"
     },
     "headline": {
-      "type": "string"
+      "type": "string",
+      "description": "Marketing Headline: Concise engineering summary"
     },
     "shortDescription": {
-      "type": "text"
+      "type": "text",
+      "description": "Short Description: Overview summary for cards and search snippets"
     },
     "description": {
-      "type": "richtext"
+      "type": "richtext",
+      "description": "Full Description: Detailed scope, operational flow, and plant design principles"
     },
     "heroImage": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image / Main Plant Photo: Primary high-resolution photograph"
     },
     "diagramImage": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Process Flow Diagram: Engineering schematic or layout diagram"
     },
     "gallery": {
       "type": "media",
       "multiple": true,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Plant Photo Gallery: Installation photographs from client sites"
     },
     "scopeOfWork": {
-      "type": "json"
+      "type": "json",
+      "description": "Scope of Supply: Deliverables included (civil, mechanical, electrical, commissioning)"
     },
     "standardCapacities": {
-      "type": "string"
+      "type": "string",
+      "description": "Standard Output Capacities: Rated range (e.g., '50 TPH to 300 TPH')"
     },
     "processSteps": {
       "type": "component",
       "repeatable": true,
-      "component": "elements.process-step"
+      "component": "elements.process-step",
+      "description": "Implementation Stages: Step-by-step plant engineering lifecycle"
     },
     "associatedEquipment": {
-      "type": "json"
+      "type": "json",
+      "description": "Core Machinery Included: List of packing machines, conveyors, and elevators"
     },
     "brochure": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "files"
-      ]
+      ],
+      "description": "Brochure PDF: Technical plant specification booklet for download"
     },
-    "seo": {
-      "type": "component",
-      "repeatable": false,
-      "component": "shared.seo"
+    "videoUrl": {
+      "type": "string",
+      "description": "Video Link: Video tour or demonstration URL"
     },
     "video": {
       "type": "media",
@@ -83,10 +95,14 @@
       "allowedTypes": [
         "videos",
         "files"
-      ]
+      ],
+      "description": "Video File: Direct upload of plant operating video"
     },
-    "videoUrl": {
-      "type": "string"
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo",
+      "description": "SEO Settings: Search engine meta title, description, and keywords"
     }
   }
 }

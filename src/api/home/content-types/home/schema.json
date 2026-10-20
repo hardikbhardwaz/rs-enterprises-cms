@@ -15,85 +15,104 @@
     "heroSlides": {
       "type": "component",
       "repeatable": true,
-      "component": "elements.hero-slide"
+      "component": "elements.hero-slide",
+      "description": "SECTION 1 — HERO ROTATING SLIDES: Carousel banners at the top of the homepage"
     },
     "heroStats": {
       "type": "component",
       "repeatable": true,
-      "component": "elements.stat-item"
-    },
-    "aboutPreviewTitle": {
-      "type": "string"
-    },
-    "aboutPreviewDescription": {
-      "type": "text"
-    },
-    "founderQuote": {
-      "type": "text"
-    },
-    "founderAuthor": {
-      "type": "string"
-    },
-    "whyChooseTitle": {
-      "type": "string"
-    },
-    "whyChooseDescription": {
-      "type": "text"
-    },
-    "finalCta": {
-      "type": "component",
-      "repeatable": false,
-      "component": "elements.cta"
-    },
-    "seo": {
-      "type": "component",
-      "repeatable": false,
-      "component": "shared.seo"
+      "component": "elements.stat-item",
+      "description": "SECTION 2 — HERO METRIC COUNTERS: Headline statistics strip below the hero"
     },
     "heroCapabilities": {
       "type": "component",
       "repeatable": true,
-      "component": "elements.hero-capability"
+      "component": "elements.hero-capability",
+      "description": "SECTION 3 — HERO CAPABILITY STRIP: Quick product route cards"
     },
     "machineryRange": {
       "type": "component",
       "repeatable": false,
-      "component": "sections.machinery-range"
+      "component": "sections.machinery-range",
+      "description": "SECTION 4 — OUR PRODUCT RANGES: Product category showcase and engineering values"
     },
     "aboutSection": {
       "type": "component",
       "repeatable": false,
-      "component": "sections.about-section"
+      "component": "sections.about-section",
+      "description": "SECTION 5 — COMPANY STORY & OVERVIEW: Editorial history, video story, and core values"
     },
     "founderSection": {
       "type": "component",
       "repeatable": false,
-      "component": "sections.founder-section"
+      "component": "sections.founder-section",
+      "description": "SECTION 6 — FOUNDER & LEADERSHIP: Founder portrait, quote, and leadership pillars"
     },
     "industriesSection": {
       "type": "component",
       "repeatable": false,
-      "component": "sections.industries-section"
+      "component": "sections.industries-section",
+      "description": "SECTION 7 — INDUSTRIES WE SERVE: Industry sector cards and trust points"
     },
     "whyChooseSection": {
       "type": "component",
       "repeatable": false,
-      "component": "sections.why-choose-section"
+      "component": "sections.why-choose-section",
+      "description": "SECTION 8 — WHY CHOOSE R.S. ENTERPRISES: Engineering advantages and confidence points"
     },
     "turnkeySection": {
       "type": "component",
       "repeatable": false,
-      "component": "sections.turnkey-section"
+      "component": "sections.turnkey-section",
+      "description": "SECTION 9 — TURNKEY SOLUTIONS JOURNEY: From Concept to Complete Plant stages"
     },
     "clientsMarquee": {
       "type": "component",
       "repeatable": false,
-      "component": "sections.clients-marquee"
+      "component": "sections.clients-marquee",
+      "description": "SECTION 10 — CLIENT LOGO MARQUEE: Dual-row scrolling logos of trusted clients"
     },
     "finalCtaSection": {
       "type": "component",
       "repeatable": false,
-      "component": "sections.final-cta-section"
+      "component": "sections.final-cta-section",
+      "description": "SECTION 11 — FINAL CALL TO ACTION: Full-width closing banner with quote buttons"
+    },
+    "aboutPreviewTitle": {
+      "type": "string",
+      "description": "Legacy Field (About Preview Title): Preserved for API compatibility"
+    },
+    "aboutPreviewDescription": {
+      "type": "text",
+      "description": "Legacy Field (About Preview Description): Preserved for API compatibility"
+    },
+    "founderQuote": {
+      "type": "text",
+      "description": "Legacy Field (Founder Quote): Preserved for API compatibility"
+    },
+    "founderAuthor": {
+      "type": "string",
+      "description": "Legacy Field (Founder Author): Preserved for API compatibility"
+    },
+    "whyChooseTitle": {
+      "type": "string",
+      "description": "Legacy Field (Why Choose Title): Preserved for API compatibility"
+    },
+    "whyChooseDescription": {
+      "type": "text",
+      "description": "Legacy Field (Why Choose Description): Preserved for API compatibility"
+    },
+    "finalCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta",
+      "description": "Legacy Field (Final CTA): Preserved for API compatibility"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo",
+      "description": "TECHNICAL SETTINGS — SEO: Search engine meta title, description, and preview image"
     }
   }
 }

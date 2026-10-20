@@ -8,20 +8,25 @@
   "options": {},
   "attributes": {
     "numericTarget": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Counter Target: Animated counter end number (e.g., 500, 25, 99)"
     },
     "suffix": {
-      "type": "string"
+      "type": "string",
+      "description": "Metric Suffix: Suffix symbol (e.g., '+', '%', 'ms')"
     },
     "staticValue": {
-      "type": "string"
+      "type": "string",
+      "description": "Static Display Value: Optional override text if not animating (e.g., '500+')"
     },
     "labelLine1": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Metric Label (Line 1): Description first line (e.g., 'Machines Delivered')"
     },
     "labelLine2": {
-      "type": "string"
+      "type": "string",
+      "description": "Metric Label (Line 2): Description second line (e.g., 'Across Pan India')"
     }
   }
 }

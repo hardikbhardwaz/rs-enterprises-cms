@@ -14,29 +14,36 @@
   "attributes": {
     "heading": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading: Page header title (e.g., 'Contact R.S. Enterprises')"
     },
     "subheading": {
-      "type": "string"
+      "type": "string",
+      "description": "Description: Subtitle paragraph below heading"
     },
     "contactDetails": {
       "type": "component",
       "repeatable": true,
-      "component": "elements.contact-detail"
+      "component": "elements.contact-detail",
+      "description": "Contact Channels: Phone numbers, sales email, and office address items"
     },
     "locations": {
-      "type": "text"
+      "type": "text",
+      "description": "Physical Plant Address: Factory location description for visitors"
     },
     "operatingHours": {
-      "type": "string"
+      "type": "string",
+      "description": "Business Hours: Operational timings (e.g., 'Mon - Sat: 9:00 AM - 6:30 PM')"
     },
     "rfqFormConfig": {
-      "type": "json"
+      "type": "json",
+      "description": "RFQ Settings: Inquiry form dropdown options and recipient configuration"
     },
     "seo": {
       "type": "component",
       "repeatable": false,
-      "component": "shared.seo"
+      "component": "shared.seo",
+      "description": "SEO Settings: Meta title, description, and preview image"
     }
   }
 }

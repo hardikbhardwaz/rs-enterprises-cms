@@ -8,34 +8,44 @@
   "options": {},
   "attributes": {
     "number": {
-      "type": "string"
+      "type": "string",
+      "description": "Category Number: Display badge (e.g., '01', '02', '03')"
     },
     "title": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading: Machinery range name (e.g., 'Packaging Machines')"
     },
     "description": {
-      "type": "text"
+      "type": "text",
+      "description": "Description: Summary of this machinery category"
     },
     "items": {
-      "type": "json"
+      "type": "json",
+      "description": "Sub-products List: Key machine names included in this category"
     },
     "href": {
       "type": "string",
-      "required": true
+      "required": true,
+      "default": "/products",
+      "description": "Button Link: Destination URL (e.g., '/products/packaging-machines')"
     },
     "ctaText": {
-      "type": "string"
+      "type": "string",
+      "default": "Explore Range",
+      "description": "Button Text: Action text (e.g., 'Explore Range', 'View Machines')"
     },
     "image": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image: Card showcase photograph"
     },
     "order": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Display Order: Sequence position in the carousel (1, 2, 3)"
     }
   }
 }

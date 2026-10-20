@@ -15,35 +15,43 @@
     "partNumber": {
       "type": "string",
       "required": true,
-      "unique": true
+      "unique": true,
+      "description": "Part Number / SKU: Unique item code (e.g., 'RSE-SP-001', 'BAG-SEAL-202')"
     },
     "name": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading / Part Name: Component title (e.g., 'Pneumatic Filling Nozzle')"
     },
     "category": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Category: Component classification (e.g., 'Nozzles', 'Load Cells', 'Belts', 'Valves')"
     },
     "spec": {
-      "type": "string"
+      "type": "string",
+      "description": "Specification: Technical dimensions, material, or rating (e.g., 'SS316, 50mm Bore')"
     },
     "description": {
-      "type": "text"
+      "type": "text",
+      "description": "Description: Part overview and function"
     },
     "compatibleMachines": {
-      "type": "json"
+      "type": "json",
+      "description": "Compatible Equipment: Array of compatible machine model names"
     },
     "inStock": {
       "type": "boolean",
-      "default": true
+      "default": true,
+      "description": "Availability: Check if component is in ready stock for immediate dispatch"
     },
     "image": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image: Component photograph"
     }
   }
 }

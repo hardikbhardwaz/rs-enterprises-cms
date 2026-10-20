@@ -13,58 +13,72 @@
   "pluginOptions": {},
   "attributes": {
     "eyebrow": {
-      "type": "string"
+      "type": "string",
+      "description": "Eyebrow Badge: Small section tag (e.g., 'ABOUT R.S. ENTERPRISES')"
     },
     "heading": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading: Main page title (e.g., 'Engineering Excellence Since Inception')"
     },
     "headingHighlight": {
-      "type": "string"
+      "type": "string",
+      "description": "Highlighted Text: Colored or emphasized phrase within heading"
     },
     "description": {
       "type": "text",
-      "required": true
+      "required": true,
+      "description": "Description: Main company introduction paragraph"
     },
     "metrics": {
       "type": "component",
       "repeatable": true,
-      "component": "elements.stat-item"
+      "component": "elements.stat-item",
+      "description": "Company Milestones: Key numerical achievements (e.g., '25+ Years', '500+ Plants')"
     },
     "founderQuote": {
-      "type": "text"
+      "type": "text",
+      "description": "Founder Quote: Inspiring quote from the founder"
     },
     "founderDesignation": {
-      "type": "string"
+      "type": "string",
+      "description": "Founder Designation: Title (e.g., 'Founder & Managing Director')"
     },
     "purpose": {
-      "type": "text"
+      "type": "text",
+      "description": "Company Purpose: Core institutional reason for existence"
     },
     "vision": {
-      "type": "text"
+      "type": "text",
+      "description": "Corporate Vision: Long-term strategic goal"
     },
     "mission": {
-      "type": "text"
+      "type": "text",
+      "description": "Mission Statement: Everyday operational pledge to clients"
     },
     "values": {
-      "type": "json"
+      "type": "json",
+      "description": "Core Values: Array of guiding business principles"
     },
     "capabilities": {
       "type": "component",
       "repeatable": true,
-      "component": "elements.capability-card"
+      "component": "elements.capability-card",
+      "description": "Manufacturing Capabilities: Workshop and engineering infrastructure cards"
     },
     "heroImage": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image / Main Facility Photo: High-resolution corporate or plant photograph"
     },
     "seo": {
       "type": "component",
       "repeatable": false,
-      "component": "shared.seo"
+      "component": "shared.seo",
+      "description": "SEO Settings: Meta title, description, and preview image"
     }
   }
 }

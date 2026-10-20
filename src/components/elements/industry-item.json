@@ -9,43 +9,53 @@
   "attributes": {
     "name": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading / Industry Name: Sector name (e.g., 'Cement & Minerals', 'Chemicals & Fertilizers')"
     },
     "slug": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Slug / Identifier: Unique URL-safe identifier (e.g., 'cement-minerals')"
     },
     "shortDescription": {
-      "type": "text"
+      "type": "text",
+      "description": "Description: Summary paragraph of solutions for this industry"
     },
     "icon": {
-      "type": "string"
+      "type": "string",
+      "description": "Icon Name: Lucide icon identifier (e.g., 'Factory', 'Layers')"
     },
     "applications": {
-      "type": "json"
+      "type": "json",
+      "description": "Applications List: Array of common packaging applications"
     },
     "relatedProducts": {
-      "type": "json"
+      "type": "json",
+      "description": "Related Machine Slugs: Machines commonly used in this industry"
     },
     "relatedSolutions": {
-      "type": "json"
+      "type": "json",
+      "description": "Related Solution Slugs: Turnkey solutions applicable to this industry"
     },
     "thumbnail": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image / Thumbnail: Showcase industry photo"
     },
     "heroImage": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Banner Image: High-resolution header image for industry detail"
     },
     "sortOrder": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Display Order: Sequence order on homepage and industry listing"
     }
   }
 }

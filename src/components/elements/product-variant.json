@@ -9,26 +9,32 @@
   "attributes": {
     "variantName": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Variant / Model Name: Designation (e.g., 'Single Spout Packer', 'Twin Spout Rotary')"
     },
     "spoutCount": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Spout Count: Number of filling heads or spouts (e.g., 1, 2, 4)"
     },
     "capacityBph": {
-      "type": "string"
+      "type": "string",
+      "description": "Capacity Rating: Rated output in bags per hour (e.g., '240–300 bags/hr')"
     },
     "valveSizes": {
-      "type": "string"
+      "type": "string",
+      "description": "Compatible Valve Sizes: Bag valve diameter range (e.g., '90–120 mm')"
     },
     "description": {
-      "type": "text"
+      "type": "text",
+      "description": "Description: Summary of this model's specific capabilities"
     },
     "image": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image: Variant photograph or diagram"
     }
   }
 }

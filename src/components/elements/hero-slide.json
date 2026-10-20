@@ -8,70 +8,86 @@
   "options": {},
   "attributes": {
     "index": {
-      "type": "string"
+      "type": "string",
+      "description": "Display Order: Slide number (e.g., 01, 02, 03)"
     },
     "eyebrow": {
-      "type": "string"
+      "type": "string",
+      "description": "Eyebrow Badge: Small badge above headline (e.g., 'PRECISION PACKAGING', 'HIGH-SPEED AUTOMATION')"
     },
     "titleLine1": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Headline Line 1: First line of the slide heading"
     },
     "titleLine2": {
-      "type": "string"
+      "type": "string",
+      "description": "Headline Line 2: Second line of the slide heading"
     },
     "titleHighlight": {
-      "type": "string"
+      "type": "string",
+      "description": "Highlighted Text: Accent word or colored phrase within the headline"
     },
     "description": {
       "type": "text",
-      "required": true
+      "required": true,
+      "description": "Slide Description: Editorial body copy explaining the machinery capability"
     },
     "primaryCta": {
       "type": "component",
       "repeatable": false,
-      "component": "elements.cta"
+      "component": "elements.cta",
+      "description": "Primary Button: Main action button (e.g., Explore Products)"
     },
     "secondaryCta": {
       "type": "component",
       "repeatable": false,
-      "component": "elements.cta"
+      "component": "elements.cta",
+      "description": "Secondary Button: Alternate button (e.g., Request a Quote)"
     },
     "desktopImage": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
-    },
-    "badgeTitle": {
-      "type": "string"
-    },
-    "badgeSubtitle": {
-      "type": "string"
-    },
-    "badgeUrl": {
-      "type": "string"
+      ],
+      "description": "Desktop Image: Main banner photo shown on desktop screens"
     },
     "mobileImage": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Mobile Image: Optional image specifically cropped for mobile screens"
+    },
+    "badgeTitle": {
+      "type": "string",
+      "description": "Featured Badge Title: Text for floating feature badge (e.g., '2026 Innovation Award')"
+    },
+    "badgeSubtitle": {
+      "type": "string",
+      "description": "Featured Badge Subtitle: Supporting badge caption"
+    },
+    "badgeUrl": {
+      "type": "string",
+      "description": "Featured Badge Link: Optional link when user clicks the badge"
     },
     "video": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "videos"
-      ]
+      ],
+      "description": "Video: Optional background video clip"
     },
     "sideLabels": {
-      "type": "json"
+      "type": "json",
+      "description": "Technical Data: Machine specifications list shown on desktop banner"
     },
     "sideCaption": {
-      "type": "string"
+      "type": "string",
+      "description": "Side Caption: Engineering caption underneath specifications"
     }
   }
 }

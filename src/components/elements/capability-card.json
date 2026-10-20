@@ -8,21 +8,25 @@
   "options": {},
   "attributes": {
     "number": {
-      "type": "string"
+      "type": "string",
+      "description": "Display Order: Sequence number (e.g., '01', '02', '03')"
     },
     "title": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading: Capability title (e.g., 'Precision CNC Machining')"
     },
     "subtitle": {
-      "type": "string"
+      "type": "string",
+      "description": "Description: Capability summary / specifications"
     },
     "image": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image: Facility or machinery demonstration photo"
     }
   }
 }

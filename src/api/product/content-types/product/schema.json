@@ -14,15 +14,18 @@
   "attributes": {
     "name": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading / Product Name: Official machine name (e.g., 'Automatic Open-Mouth Bagging Machine')"
     },
     "slug": {
       "type": "string",
       "required": true,
-      "unique": true
+      "unique": true,
+      "description": "Slug / URL Key: URL identifier for website routing (e.g., 'open-mouth-packer')"
     },
     "model": {
-      "type": "string"
+      "type": "string",
+      "description": "Model Number: Machine series code (e.g., 'RS-OMP-600')"
     },
     "category": {
       "type": "enumeration",
@@ -31,69 +34,40 @@
         "net-bagging",
         "material-handling"
       ],
-      "required": true
+      "required": true,
+      "description": "Product Category: Select primary machine classification"
     },
     "headline": {
-      "type": "string"
+      "type": "string",
+      "description": "Marketing Headline: Concise highlight phrase shown beneath product title"
     },
     "shortDescription": {
-      "type": "text"
+      "type": "text",
+      "description": "Short Description: Brief 1-2 sentence overview for catalog cards and search summaries"
     },
     "description": {
-      "type": "richtext"
+      "type": "richtext",
+      "description": "Full Description: Detailed editorial body text, engineering details, and principles"
     },
     "heroImage": {
       "type": "media",
       "multiple": false,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image / Main Product Photo: Primary photograph shown at the top of the product page"
     },
     "gallery": {
       "type": "media",
       "multiple": true,
       "allowedTypes": [
         "images"
-      ]
+      ],
+      "description": "Image Gallery: Additional photographs showing angles, spouts, and control panels"
     },
     "videoUrl": {
-      "type": "string"
-    },
-    "brochure": {
-      "type": "media",
-      "multiple": false,
-      "allowedTypes": [
-        "files"
-      ]
-    },
-    "features": {
-      "type": "json"
-    },
-    "applications": {
-      "type": "json"
-    },
-    "industries": {
-      "type": "json"
-    },
-    "specifications": {
-      "type": "component",
-      "repeatable": true,
-      "component": "elements.spec-row"
-    },
-    "variants": {
-      "type": "component",
-      "repeatable": true,
-      "component": "elements.product-variant"
-    },
-    "relatedProducts": {
-      "type": "relation",
-      "relation": "manyToMany",
-      "target": "api::product.product"
-    },
-    "seo": {
-      "type": "component",
-      "repeatable": false,
-      "component": "shared.seo"
+      "type": "string",
+      "description": "Video Link: YouTube or Vimeo video link demonstration"
     },
     "video": {
       "type": "media",
@@ -101,7 +75,52 @@
       "allowedTypes": [
         "videos",
         "files"
-      ]
+      ],
+      "description": "Video File: Direct upload of machine operational video"
+    },
+    "brochure": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "files"
+      ],
+      "description": "Brochure PDF: Technical data sheet available for visitor download"
+    },
+    "features": {
+      "type": "json",
+      "description": "Key Features List: Array of bulleted features"
+    },
+    "applications": {
+      "type": "json",
+      "description": "Suitable Applications: Materials handled (e.g., 'Cement', 'Dry Mix', 'Grains')"
+    },
+    "industries": {
+      "type": "json",
+      "description": "Industries: Target sectors (e.g., 'Construction Chemicals', 'Agriculture')"
+    },
+    "specifications": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.spec-row",
+      "description": "Technical Specifications: Exact engineering table parameters and values"
+    },
+    "variants": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.product-variant",
+      "description": "Machine Variants: Spout options and capacity variations"
+    },
+    "relatedProducts": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::product.product",
+      "description": "Related Equipment: Cross-sell machines recommended with this model"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo",
+      "description": "SEO Settings: Meta title, description, and keywords for Google indexing"
     }
   }
 }

@@ -9,18 +9,22 @@
   "attributes": {
     "stepNumber": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Step / Phase Number: Sequence label (e.g., '01', '02', '03')"
     },
     "title": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading / Phase Name: Step title (e.g., 'Engineering & Layout Design')"
     },
     "description": {
       "type": "text",
-      "required": true
+      "required": true,
+      "description": "Description: Summary of activities completed in this phase"
     },
     "icon": {
-      "type": "string"
+      "type": "string",
+      "description": "Icon Name: Lucide icon name (e.g., 'Compass', 'Cpu', 'CheckCircle')"
     }
   }
 }

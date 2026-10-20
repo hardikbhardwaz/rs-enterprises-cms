@@ -9,20 +9,25 @@
   "attributes": {
     "label": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Heading / Category: Statement badge or title (e.g., 'OUR VISION', 'CORE VALUES')"
     },
     "text": {
-      "type": "text"
+      "type": "text",
+      "description": "Description: Narrative statement content"
     },
     "lines": {
-      "type": "json"
+      "type": "json",
+      "description": "Bullet Points: List of bullet items (if multi-line format is used)"
     },
     "icon": {
-      "type": "string"
+      "type": "string",
+      "description": "Icon Name: Lucide icon identifier (e.g., 'Target', 'Compass')"
     },
     "isHighlighted": {
       "type": "boolean",
-      "default": false
+      "default": false,
+      "description": "Highlight Card: Displays this card with accent border/background"
     }
   }
 }

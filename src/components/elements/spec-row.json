@@ -9,17 +9,21 @@
   "attributes": {
     "parameter": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Specification Name: Parameter label (e.g., 'Bagging Speed', 'Weighing Accuracy', 'Power Requirement')"
     },
     "value": {
       "type": "string",
-      "required": true
+      "required": true,
+      "description": "Exact Value: Numerical or technical specification (e.g., '200–600 bags/hr', '±0.2%', '415V 50Hz')"
     },
     "standard": {
-      "type": "string"
+      "type": "string",
+      "description": "Standard / Test Method: Optional testing standard (e.g., 'ISO 9001', 'OIML R61')"
     },
     "notes": {
-      "type": "string"
+      "type": "string",
+      "description": "Additional Notes: Clarifications or customizable options"
     }
   }
 }
