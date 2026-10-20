@@ -49,6 +49,51 @@
       "type": "component",
       "repeatable": false,
       "component": "shared.seo"
+    },
+    "heroCapabilities": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.hero-capability"
+    },
+    "machineryRange": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.machinery-range"
+    },
+    "aboutSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.about-section"
+    },
+    "founderSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.founder-section"
+    },
+    "industriesSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.industries-section"
+    },
+    "whyChooseSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.why-choose-section"
+    },
+    "turnkeySection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.turnkey-section"
+    },
+    "clientsMarquee": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.clients-marquee"
+    },
+    "finalCtaSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.final-cta-section"
     }
   }
 }

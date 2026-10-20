@@ -1,0 +1,51 @@
+{
+  "collectionName": "components_sections_industries_sections",
+  "info": {
+    "displayName": "Industries Section",
+    "icon": "dashboard",
+    "description": "Industries We Serve catalogue and trust strip"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "cta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "accentScript": {
+      "type": "string"
+    },
+    "heroVisual": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "heroVisualTagline": {
+      "type": "json"
+    },
+    "industries": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.industry-item"
+    },
+    "trustPoints": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.industry-trust-point"
+    }
+  }
+}

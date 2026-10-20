@@ -1,0 +1,51 @@
+{
+  "collectionName": "components_elements_industry_items",
+  "info": {
+    "displayName": "Industry Item",
+    "icon": "briefcase",
+    "description": "Industry served card"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "string",
+      "required": true
+    },
+    "shortDescription": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "applications": {
+      "type": "json"
+    },
+    "relatedProducts": {
+      "type": "json"
+    },
+    "relatedSolutions": {
+      "type": "json"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "sortOrder": {
+      "type": "integer"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_sections_final_cta_sections",
+  "info": {
+    "displayName": "Final CTA Section",
+    "icon": "paperPlane",
+    "description": "Full-width closing call to action"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "primaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "secondaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "highlights": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.final-cta-highlight"
+    }
+  }
+}

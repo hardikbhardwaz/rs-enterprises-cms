@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_elements_turnkey_showcases",
+  "info": {
+    "displayName": "Turnkey Solution Showcase",
+    "icon": "layer",
+    "description": "Plant showcase card in Turnkey section"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "systems": {
+      "type": "json"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

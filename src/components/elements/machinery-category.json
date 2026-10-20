@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_elements_machinery_categories",
+  "info": {
+    "displayName": "Machinery Category Card",
+    "icon": "cube",
+    "description": "Category showcase card in Our Machinery Range"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "items": {
+      "type": "json"
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    },
+    "ctaText": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "order": {
+      "type": "integer"
+    }
+  }
+}

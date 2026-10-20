@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_elements_client_logo_items",
+  "info": {
+    "displayName": "Client Logo Item",
+    "icon": "picture",
+    "description": "Client logo entry with dimensions and industry"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "string",
+      "required": true
+    },
+    "alt": {
+      "type": "string"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "width": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "row": {
+      "type": "integer",
+      "default": 1
+    },
+    "displayOrder": {
+      "type": "integer"
+    }
+  }
+}

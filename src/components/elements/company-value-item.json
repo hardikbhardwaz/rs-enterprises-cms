@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_company_value_items",
+  "info": {
+    "displayName": "Company Value Item",
+    "icon": "shield",
+    "description": "Value strip item in About section"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

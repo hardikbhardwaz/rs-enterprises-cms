@@ -1,0 +1,60 @@
+{
+  "collectionName": "components_sections_founder_sections",
+  "info": {
+    "displayName": "Founder Section",
+    "icon": "user",
+    "description": "Founder story, portrait, quote and leadership pillars"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "paragraphs": {
+      "type": "json"
+    },
+    "metrics": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.stat-item"
+    },
+    "cta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "quoteText": {
+      "type": "text"
+    },
+    "quoteAuthor": {
+      "type": "string"
+    },
+    "quoteDesignation": {
+      "type": "string"
+    },
+    "founderImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "valuePillars": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.value-pillar"
+    },
+    "taglineLine1": {
+      "type": "string"
+    },
+    "taglineLine2": {
+      "type": "string"
+    }
+  }
+}

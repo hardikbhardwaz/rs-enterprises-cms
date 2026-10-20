@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_hero_capabilities",
+  "info": {
+    "displayName": "Hero Capability",
+    "icon": "bulletList",
+    "description": "Quick link strip item on hero slide"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

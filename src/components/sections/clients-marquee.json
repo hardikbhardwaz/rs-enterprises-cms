@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_sections_clients_marquees",
+  "info": {
+    "displayName": "Client Logo Marquee Section",
+    "icon": "carousel",
+    "description": "Dual-row client logo marquee"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "supportingText": {
+      "type": "string"
+    },
+    "clientLogos": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.client-logo-item"
+    }
+  }
+}

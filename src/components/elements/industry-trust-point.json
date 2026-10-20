@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_elements_industry_trust_points",
+  "info": {
+    "displayName": "Industry Trust Point",
+    "icon": "award",
+    "description": "Trust strip point in industries section"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "stat": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    }
+  }
+}

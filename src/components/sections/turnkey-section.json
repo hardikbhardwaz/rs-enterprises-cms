@@ -1,0 +1,65 @@
+{
+  "collectionName": "components_sections_turnkey_sections",
+  "info": {
+    "displayName": "Turnkey Solutions Section",
+    "icon": "server",
+    "description": "From Concept to Complete Plant 6-stage journey & showcases"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "ctaPrimary": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "ctaSecondary": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "capabilities": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.capability-card"
+    },
+    "heroVisual": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "projectStages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.process-step"
+    },
+    "solutions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.turnkey-showcase"
+    },
+    "ctaStripPoints": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.turnkey-cta-point"
+    },
+    "ctaStripButton": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    }
+  }
+}

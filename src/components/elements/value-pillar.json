@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_value_pillars",
+  "info": {
+    "displayName": "Value Pillar",
+    "icon": "star",
+    "description": "Founder section pillar"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

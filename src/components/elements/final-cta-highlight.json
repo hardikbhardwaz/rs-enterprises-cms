@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_final_cta_highlights",
+  "info": {
+    "displayName": "Final CTA Highlight",
+    "icon": "check",
+    "description": "Support highlight item below final CTA"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

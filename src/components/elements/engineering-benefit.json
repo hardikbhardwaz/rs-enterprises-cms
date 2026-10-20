@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_elements_engineering_benefits",
+  "info": {
+    "displayName": "Engineering Benefit",
+    "icon": "check",
+    "description": "Benefit card in Why Choose section"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "sortOrder": {
+      "type": "integer"
+    }
+  }
+}

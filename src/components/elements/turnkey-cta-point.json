@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_turnkey_cta_points",
+  "info": {
+    "displayName": "Turnkey CTA Point",
+    "icon": "bulletList",
+    "description": "Bottom strip trust point in turnkey section"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

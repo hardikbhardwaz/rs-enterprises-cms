@@ -1,0 +1,87 @@
+{
+  "collectionName": "components_sections_about_sections",
+  "info": {
+    "displayName": "About Section",
+    "icon": "file",
+    "description": "Comprehensive editorial about section on homepage"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "headingPart1": {
+      "type": "string"
+    },
+    "headingPart2": {
+      "type": "string"
+    },
+    "headingPart3": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "ctaPrimary": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "ctaSecondary": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "metrics": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.stat-item"
+    },
+    "founderQuote": {
+      "type": "text"
+    },
+    "founderAuthor": {
+      "type": "string"
+    },
+    "founderDesignation": {
+      "type": "string"
+    },
+    "founderVideoStoryLabel": {
+      "type": "string"
+    },
+    "founderVideoStoryDuration": {
+      "type": "string"
+    },
+    "founderVideoStoryUrl": {
+      "type": "string"
+    },
+    "statements": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.editorial-statement"
+    },
+    "capabilities": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.capability-card"
+    },
+    "valueStrip": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.company-value-item"
+    },
+    "tagline": {
+      "type": "json"
+    }
+  }
+}

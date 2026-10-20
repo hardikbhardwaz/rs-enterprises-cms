@@ -52,6 +52,26 @@
     },
     "badgeUrl": {
       "type": "string"
+    },
+    "mobileImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "sideLabels": {
+      "type": "json"
+    },
+    "sideCaption": {
+      "type": "string"
     }
   }
 }

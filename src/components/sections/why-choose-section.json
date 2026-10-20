@@ -1,0 +1,72 @@
+{
+  "collectionName": "components_sections_why_choose_sections",
+  "info": {
+    "displayName": "Why Choose Section",
+    "icon": "thumbUp",
+    "description": "Why Choose R.S. Enterprises section"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "machineryVisual": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "benefits": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.engineering-benefit"
+    },
+    "rightColumnEyebrow": {
+      "type": "string"
+    },
+    "advantages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.right-advantage"
+    },
+    "ctaBandEyebrow": {
+      "type": "string"
+    },
+    "ctaBandHeading": {
+      "type": "string"
+    },
+    "ctaBandDescription": {
+      "type": "text"
+    },
+    "ctaBandPrimaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "ctaBandSecondaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.cta"
+    },
+    "ctaBandTrustPoints": {
+      "type": "json"
+    },
+    "ctaBandVisual": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_right_advantages",
+  "info": {
+    "displayName": "Right Column Advantage",
+    "icon": "bulletList",
+    "description": "Advantage item in Why Choose section"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

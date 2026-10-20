@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_engineering_values",
+  "info": {
+    "displayName": "Engineering Value Item",
+    "icon": "check",
+    "description": "Value strip item with icon and 2-line label"
+  },
+  "options": {},
+  "attributes": {
+    "iconName": {
+      "type": "string"
+    },
+    "line1": {
+      "type": "string",
+      "required": true
+    },
+    "line2": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
