@@ -482,6 +482,69 @@ export interface ApiAboutAbout extends Struct.SingleTypeSchema {
   };
 }
 
+export interface ApiBlogPostBlogPost extends Struct.CollectionTypeSchema {
+  collectionName: 'blog_posts';
+  info: {
+    description: 'Technical engineering guides, machine comparisons, and buyer articles for R.S. Enterprises';
+    displayName: 'Blog Post';
+    pluralName: 'blog-posts';
+    singularName: 'blog-post';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    authorName: Schema.Attribute.String;
+    body: Schema.Attribute.Blocks & Schema.Attribute.Required;
+    category: Schema.Attribute.Enumeration<
+      [
+        'Cement & Bulk Packing',
+        'Machine Comparisons',
+        'Powder Packaging Engineering',
+        'Material Handling & Silos',
+        'Drymix & Wall Putty',
+        'Maintenance & Troubleshooting',
+      ]
+    > &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<'Cement & Bulk Packing'>;
+    comparisonTables: Schema.Attribute.JSON;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    ctaHeading: Schema.Attribute.String;
+    ctaLabel: Schema.Attribute.String;
+    excerpt: Schema.Attribute.Text & Schema.Attribute.Required;
+    faqs: Schema.Attribute.Component<'shared.faq-item', true>;
+    heroImage: Schema.Attribute.Media<'images'>;
+    heroImageAlt: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::blog-post.blog-post'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    readTime: Schema.Attribute.String &
+      Schema.Attribute.DefaultTo<'5 min read'>;
+    relatedPosts: Schema.Attribute.Relation<
+      'manyToMany',
+      'api::blog-post.blog-post'
+    >;
+    relatedProducts: Schema.Attribute.Relation<
+      'manyToMany',
+      'api::product.product'
+    >;
+    reviewerName: Schema.Attribute.String;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
+    slug: Schema.Attribute.UID<'title'> & Schema.Attribute.Required;
+    title: Schema.Attribute.String & Schema.Attribute.Required;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiClientClient extends Struct.CollectionTypeSchema {
   collectionName: 'clients';
   info: {
@@ -564,23 +627,56 @@ export interface ApiHomeHome extends Struct.SingleTypeSchema {
   attributes: {
     aboutPreviewDescription: Schema.Attribute.Text;
     aboutPreviewTitle: Schema.Attribute.String;
+    aboutSection: Schema.Attribute.Component<'sections.about-section', false>;
+    clientsMarquee: Schema.Attribute.Component<
+      'sections.clients-marquee',
+      false
+    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     finalCta: Schema.Attribute.Component<'elements.cta', false>;
+    finalCtaSection: Schema.Attribute.Component<
+      'sections.final-cta-section',
+      false
+    >;
     founderAuthor: Schema.Attribute.String;
     founderQuote: Schema.Attribute.Text;
+    founderSection: Schema.Attribute.Component<
+      'sections.founder-section',
+      false
+    >;
+    heroCapabilities: Schema.Attribute.Component<
+      'elements.hero-capability',
+      true
+    >;
     heroSlides: Schema.Attribute.Component<'elements.hero-slide', true>;
     heroStats: Schema.Attribute.Component<'elements.stat-item', true>;
+    industriesSection: Schema.Attribute.Component<
+      'sections.industries-section',
+      false
+    >;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::home.home'> &
       Schema.Attribute.Private;
+    machineryRange: Schema.Attribute.Component<
+      'sections.machinery-range',
+      false
+    >;
     publishedAt: Schema.Attribute.DateTime;
     seo: Schema.Attribute.Component<'shared.seo', false>;
+    turnkeySection: Schema.Attribute.Component<
+      'sections.turnkey-section',
+      false
+    >;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     whyChooseDescription: Schema.Attribute.Text;
+    whyChooseSection: Schema.Attribute.Component<
+      'sections.why-choose-section',
+      false
+    >;
     whyChooseTitle: Schema.Attribute.String;
   };
 }
@@ -638,6 +734,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     description: Schema.Attribute.RichText;
+    faqs: Schema.Attribute.Component<'shared.faq-item', true>;
     features: Schema.Attribute.JSON;
     gallery: Schema.Attribute.Media<'images', true>;
     headline: Schema.Attribute.String;
@@ -1342,6 +1439,7 @@ declare module '@strapi/strapi' {
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
       'api::about.about': ApiAboutAbout;
+      'api::blog-post.blog-post': ApiBlogPostBlogPost;
       'api::client.client': ApiClientClient;
       'api::contact.contact': ApiContactContact;
       'api::home.home': ApiHomeHome;

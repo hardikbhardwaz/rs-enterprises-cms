@@ -116,6 +116,12 @@
       "target": "api::product.product",
       "description": "Related Equipment: Cross-sell machines recommended with this model"
     },
+    "faqs": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.faq-item",
+      "description": "Engineering & Buyer FAQs shown on the product detail page"
+    },
     "seo": {
       "type": "component",
       "repeatable": false,
