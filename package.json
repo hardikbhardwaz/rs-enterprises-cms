@@ -16,10 +16,10 @@
     "postbuild": "node scripts/postbuild.js"
   },
   "dependencies": {
-    "@strapi/database": "5.58.0",
-    "@strapi/plugin-cloud": "5.58.0",
-    "@strapi/plugin-users-permissions": "5.58.0",
-    "@strapi/strapi": "5.58.0",
+    "@strapi/database": "5.64.0",
+    "@strapi/plugin-cloud": "5.64.0",
+    "@strapi/plugin-users-permissions": "5.64.0",
+    "@strapi/strapi": "5.64.0",
     "better-sqlite3": "12.8.0",
     "mysql2": "^3.24.5",
     "react": "^18.0.0",

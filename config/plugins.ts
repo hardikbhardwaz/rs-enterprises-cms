@@ -4,7 +4,6 @@ const allowedMediaTypes = [
   'image/jpeg',
   'image/png',
   'image/webp',
-  'image/svg+xml',
   'image/gif',
   'video/mp4',
   'video/quicktime',
@@ -16,6 +15,10 @@ const allowedMediaTypes = [
 ];
 
 const deniedTypes = [
+  'image/svg+xml',
+  'text/html',
+  'application/javascript',
+  'text/javascript',
   'application/vnd.microsoft.portable-executable',
   'application/x-msdownload',
   'application/x-msdos-program',
@@ -38,7 +41,7 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Plugin =>
   upload: {
     config: {
       provider: 'local',
-      sizeLimit: env.int('UPLOADS_SIZE_LIMIT', 100 * 1024 * 1024),
+      sizeLimit: env.int('UPLOADS_SIZE_LIMIT', 25 * 1024 * 1024),
       security: {
         allowedTypes: allowedMediaTypes,
         deniedTypes,
