@@ -46,7 +46,9 @@
     "@swc/core": "1.10.18",
     "axios": "1.21.1",
     "dompurify": "3.5.0",
+    "esbuild": "0.28.2",
     "glob": "14.0.7",
+    "koa-body": "8.0.1",
     "markdown-it": "14.3.3",
     "nodemailer": "10.6.1"
   }
