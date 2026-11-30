@@ -21,7 +21,7 @@
     "@strapi/plugin-users-permissions": "5.64.0",
     "@strapi/strapi": "5.64.0",
     "better-sqlite3": "12.8.0",
-    "mysql2": "^3.24.5",
+    "mysql2": "^3.26.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.30.3",
@@ -42,10 +42,12 @@
     "installId": "eaaad7ad42ea56521ca54abd57e00555dc5e18351fdaec610a2fe3b22ef27eae"
   },
   "overrides": {
+    "@hono/node-server": "2.1.11",
     "@swc/core": "1.10.18",
-    "axios": "1.20.0",
-    "dompurify": "3.4.16",
-    "markdown-it": "14.3.2",
-    "nodemailer": "10.0.14"
+    "axios": "1.21.1",
+    "dompurify": "3.5.0",
+    "glob": "14.0.7",
+    "markdown-it": "14.3.3",
+    "nodemailer": "10.6.1"
   }
 }
