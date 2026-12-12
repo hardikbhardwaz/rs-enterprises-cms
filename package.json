@@ -43,10 +43,15 @@
   },
   "overrides": {
     "@hono/node-server": "2.1.11",
+    "@strapi/cloud-cli": {
+      "minimatch": "11.0.12",
+      "tar": "7.5.24"
+    },
     "@strapi/core": {
       "undici": "8.14.1"
     },
     "@strapi/data-transfer": {
+      "tar": "7.5.24",
       "ws": "8.23.2"
     },
     "@swc/core": "1.10.18",
